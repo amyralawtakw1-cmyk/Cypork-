@@ -1,0 +1,7 @@
+manga-ocr
+fastapi
+uvicorn
+pillow
+arabic-reshaper
+python-bidi
+deep-translator
